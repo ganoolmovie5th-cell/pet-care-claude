@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Navigate } from 'react-router-dom';
+import { Link, Navigate } from 'react-router-dom';
 import { useAuth } from '../hooks/useAuth';
 import { firebaseConfigured } from '../services/firebase-config';
 import { demoCredentials, demoMode } from '../services/demo';
@@ -67,6 +67,9 @@ export default function Login() {
         <button className="btn" type="submit" disabled={busy || (!demoMode && !firebaseConfigured)}>
           {busy ? 'Masuk…' : 'Masuk'}
         </button>
+        <Link className="legal-link" to="/privasi">
+          Kebijakan Privasi
+        </Link>
       </form>
     </main>
   );

@@ -22,6 +22,7 @@ export default function Layout({ children }: { children: ReactNode }) {
         </nav>
 
         <div className="sidebar-footer">
+          <NavLink to="/privasi">Kebijakan Privasi</NavLink>
           <span>{user?.email}</span>
           <button type="button" className="btn-ghost" onClick={() => logout()}>
             Keluar
