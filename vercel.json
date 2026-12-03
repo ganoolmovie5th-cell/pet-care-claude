@@ -2,6 +2,7 @@
   "buildCommand": "cd web && npm install --legacy-peer-deps && npm run build",
   "outputDirectory": "web/dist",
   "rewrites": [
-    { "source": "/:path(login|privasi|bookings|reviews)", "destination": "/index.html" }
+    { "source": "/:path(login|privasi|bookings|reviews)", "destination": "/index.html" },
+    { "source": "/:path(login|privasi|bookings|reviews)/", "destination": "/index.html" }
   ]
 }
