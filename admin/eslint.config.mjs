@@ -3,8 +3,10 @@ import nextTypescript from 'eslint-config-next/typescript';
 
 // eslint 9 flat config. eslint-config-next v16 already exports flat arrays,
 // so no FlatCompat shim is needed.
-export default [
+const config = [
   { ignores: ['.next/**', 'node_modules/**', 'next-env.d.ts'] },
   ...next,
   ...nextTypescript,
 ];
+
+export default config;
